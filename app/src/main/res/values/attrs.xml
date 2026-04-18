@@ -1,0 +1,27 @@
+<resources>
+
+    <attr name="text" format="string"/>
+    <attr name="bgColor" format="color"/>
+    <attr name="fontSize" format="dimension"/>
+
+    <declare-styleable name="ComponentInput">
+        <attr name="labelText" format="string"/>
+        <attr name="hintText" format="string"/>
+        <attr name="iconSrc" format="reference"/>
+        <attr name="isPassword" format="boolean"/>
+        <attr name="fontSize"/>
+        <attr name="suffixIcon" format="reference"/>
+    </declare-styleable>
+
+    <declare-styleable name="ComponentButton">
+        <attr name="text"/>
+        <attr name="bgColor"/>
+    </declare-styleable>
+
+    <declare-styleable name="ComponentSocial">
+        <attr name="text"/>
+        <attr name="icon" format="reference"/>
+        <attr name="bgColor"/>
+    </declare-styleable>
+
+</resources>

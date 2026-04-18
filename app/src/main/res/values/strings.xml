@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Login Clone</string>
+    <string name="or_sign_in_with">Or sign in with</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="register_now">Register Now!</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="sign_in_to_access_your_account">Sign in to access your account</string>
+    <string name="sign_in">Sign In</string>
+    <string name="login">Login</string>
+</resources>
